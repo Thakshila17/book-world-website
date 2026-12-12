@@ -1,11 +1,15 @@
-// Book search and category filter.
+
+// =====================================================
+// BOOK SEARCH AND CATEGORY FILTER
+// =====================================================
+
 const searchInput = document.querySelector("#book-search");
 const categoryFilter = document.querySelector("#category-filter");
 const bookCards = [...document.querySelectorAll(".book-card")];
 const emptyState = document.querySelector("#empty-state");
 const collectionTitle = document.querySelector("#collection-title");
 
-// Update the page heading according to the selected category.
+// Update collection heading
 function updateCollectionTitle() {
   if (!collectionTitle || !categoryFilter) return;
 
@@ -19,7 +23,7 @@ function updateCollectionTitle() {
   }
 }
 
-// Filter books and update the heading.
+// Filter books
 function filterBooks() {
   const term = (searchInput?.value || "").toLowerCase().trim();
   const category = categoryFilter?.value || "all";
@@ -47,11 +51,11 @@ function filterBooks() {
   updateCollectionTitle();
 }
 
-// Listen for search and category changes.
+// Search and filter events
 searchInput?.addEventListener("input", filterBooks);
 categoryFilter?.addEventListener("change", filterBooks);
 
-// Read the selected category from the URL.
+// Read category from URL
 const requestedCategory = new URLSearchParams(
   window.location.search
 ).get("category");
@@ -66,10 +70,14 @@ if (requestedCategory && categoryFilter) {
   }
 }
 
-// Apply the initial filter and heading.
+// Initial filtering
 filterBooks();
 
-// CART 
+
+// =====================================================
+// SHOPPING CART
+// =====================================================
+
 const cartStatus = document.querySelector("#cart-status");
 const cartPopup = document.querySelector("#cart-popup");
 const cartToggle = document.querySelector("#cart-toggle");
@@ -79,7 +87,7 @@ const cartCount = document.querySelector("#cart-count");
 const cartPopupTotal = document.querySelector("#cart-popup-total");
 const clearCartButton = document.querySelector("#clear-cart");
 
-// Get saved cart items from localStorage
+// Get saved cart items
 function getCartItems() {
   return JSON.parse(localStorage.getItem("bookworldCart")) || [];
 }
@@ -115,10 +123,10 @@ function renderCartPopup() {
     `;
   }
 
- if (cartPopupTotal) {
-  cartPopupTotal.textContent =
-    `Rs. ${totalPrice.toLocaleString("en-LK")}`;
-}
+  if (cartPopupTotal) {
+    cartPopupTotal.textContent =
+      `Rs. ${totalPrice.toLocaleString("en-LK")}`;
+  }
 
   if (!cartPopupItems) return;
 
@@ -156,7 +164,7 @@ function renderCartPopup() {
   `).join("");
 }
 
-// Add a book to the cart
+// Add book to cart
 document.querySelectorAll(".add-cart").forEach((button) => {
   button.addEventListener("click", () => {
     const card = button.closest(".book-card");
@@ -171,7 +179,7 @@ document.querySelectorAll(".add-cart").forEach((button) => {
     const priceText = card.querySelector(".book-card-bottom strong")
       ?.textContent || "";
 
-   const price = Number(priceText.replace(/\D/g, ""));
+    const price = Number(priceText.replace(/\D/g, ""));
 
     if (!title || !image || !Number.isFinite(price)) {
       alert("Unable to add this item. Please check its product details.");
@@ -213,7 +221,7 @@ cartToggle?.addEventListener("click", () => {
   renderCartPopup();
 });
 
-// Also support an existing cart-status link/button
+// Cart status click
 cartStatus?.addEventListener("click", (event) => {
   if (cartPopup) {
     event.preventDefault();
@@ -222,12 +230,12 @@ cartStatus?.addEventListener("click", (event) => {
   }
 });
 
-// Close popup
+// Close cart popup
 closeCart?.addEventListener("click", () => {
   cartPopup?.classList.remove("active");
 });
 
-// Close popup only when clicking outside the cart
+// Close cart when clicking outside
 document.addEventListener("click", (event) => {
   if (!cartPopup) return;
 
@@ -275,14 +283,102 @@ cartPopupItems?.addEventListener("click", (event) => {
   saveCartItems(cart);
 });
 
-// Clear the cart
+// Clear cart
 clearCartButton?.addEventListener("click", () => {
   saveCartItems([]);
 });
 
-// Load saved cart when page opens
+// Load saved cart
 renderCartPopup();
 
 
+// =====================================================
+// MOBILE HAMBURGER NAVIGATION
+// =====================================================
 
+document.addEventListener("DOMContentLoaded", () => {
 
+  const menuToggle = document.querySelector(".menu-toggle");
+  const mainNav = document.querySelector(".main-nav");
+
+  if (!menuToggle || !mainNav) return;
+
+  const menuIcon = menuToggle.querySelector("i");
+
+  // Close navigation menu
+  const closeMenu = () => {
+    mainNav.classList.remove("is-open");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute(
+      "aria-label",
+      "Open navigation menu"
+    );
+
+    if (menuIcon) {
+      menuIcon.classList.remove("fa-xmark");
+      menuIcon.classList.add("fa-bars");
+    }
+  };
+
+  // Open and close menu
+  menuToggle.addEventListener("click", () => {
+
+    const isOpen = mainNav.classList.toggle("is-open");
+
+    menuToggle.setAttribute(
+      "aria-expanded",
+      String(isOpen)
+    );
+
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen
+        ? "Close navigation menu"
+        : "Open navigation menu"
+    );
+
+    if (menuIcon) {
+      menuIcon.classList.toggle("fa-bars", !isOpen);
+      menuIcon.classList.toggle("fa-xmark", isOpen);
+    }
+
+  });
+
+  // Close menu after clicking a navigation link
+  mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener("click", (event) => {
+
+    if (
+      !mainNav.contains(event.target) &&
+      !menuToggle.contains(event.target)
+    ) {
+      closeMenu();
+    }
+
+  });
+
+  // Close menu using Escape key
+  document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape") {
+      closeMenu();
+      menuToggle.focus();
+    }
+
+  });
+
+  // Close menu when resizing to desktop
+  window.addEventListener("resize", () => {
+
+    if (window.innerWidth > 767) {
+      closeMenu();
+    }
+
+  });
+
+});
