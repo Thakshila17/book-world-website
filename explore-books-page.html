@@ -1,79 +1,881 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Explore Books | Book World</title>
-   
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/categories-page.css">
-</head>
-
-<body>
-
-    <!-- HEADER -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookWorld | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/mobile-responsive.css" />
+  </head>
+  <body>
+    <!-- LOGO -->
     <header class="site-header">
-        <div class="header-container">
+      <div class="header-container">
+        <!-- MOBILE MENU TOGGLE -->
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <a class="brand" href="index.html">
+          <div class="brand-mark">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+          </div>
+          <span>Book<span>World</span></span>
+        </a>
 
-        <div class="brand">
-            <img src="images/logo.jpg" alt="Book World Logo" class="site-logo">
+        <!-- NAV BAR -->
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a class="active" href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
+        </nav>
 
-            <div class="title-area">
-                <h1 class="site-title">Book World</h1>
-            </div>
-        </div>
-        </div>
+        <a class="profile-link" aria-label="Your account">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
     </header>
 
-    <!-- MAIN CONTENT -->
-    <main>
-        <h2 class="page-title">Explore Books</h2>
-        <section class="book-links">
-            <div class="category-cards-container">
+    <main class="page-main">
+      <section class="page-intro">
+        <!-- Top row -->
+        <div class="intro-top">
+          <a class="back-link" href="categories-page.html">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to categories
+          </a>
+          <!-- CART -->
+          <div class="cart-container">
+            <button class="cart-toggle" id="cart-toggle" type="button">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <p>Your Cart</p>
+              <span id="cart-count">0</span>
+            </button>
 
-                <a href="#" class="category-card">
-                    <img src="images/explore-best-selling-books-button.jpg" alt="Best Selling Books">
-                    <span>Best Selling Books of the Month</span>
-                </a>
+            <div class="cart-popup" id="cart-popup">
+              <div class="cart-popup-header">
+                <h3>My Shopping Cart</h3>
 
-                <a href="#" class="category-card">
-                    <img src="images/explore-new-arrivals-button.jpg" alt="New Arrivals">
-                    <span>New Arrivals</span>
-                </a>
+                <button id="close-cart" type="button">
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+              </div>
 
-                <a href="#" class="category-card">
-                    <img src="images/explore-award-winning-button.jpg" alt="Award Winning Books">
-                    <span>Award Winning Books</span>
-                </a>
+              <div class="cart-popup-items" id="cart-popup-items">
+                <p class="empty-cart-message">Your cart is currently empty.</p>
+              </div>
+
+              <div class="cart-popup-footer">
+                <div class="cart-total">
+                  <span>Total:</span>
+                  <strong id="cart-popup-total">Rs. 0.00</strong>
+                </div>
+
+                <button class="clear-cart-btn" id="clear-cart" type="button">
+                  Clear Cart
+                </button>
+              </div>
             </div>
-        </section>
-
-        <!-- BACK LINK -->
-        <div class="back-link">
-            <a href="index.html">← Back</a>
+          </div>
         </div>
-    </main>
 
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-container">
-        <div class="footer-info">
-            <h3>Book World</h3>
-            <p>
-                123 Book Street <br>
-                City Center <br>
-                Sri Lanka <br>
-                Phone: +94 12 345 6789 <br>
-                Email: bookworld@gmail.com
+        <!-- Title -->
+        <div class="intro-center">
+          <h1 id="collection-title">Explore Books</h1>
+          <p>
+            Browse our selection and find a book for your next reading
+            moment.....
+          </p>
+        </div>
+
+        <!-- Bottom row -->
+        <div class="intro-bottom">
+          <span class="eyebrow">The BookWorld Collection</span>
+
+          <div class="book-tools">
+            <label class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                id="book-search"
+                type="search"
+                placeholder="Search books..."
+                aria-label="Search books"
+              />
+            </label>
+
+            <select id="category-filter" aria-label="Filter by category">
+              <option value="all">All categories</option>
+              <option value="fiction">Fiction</option>
+              <option value="non-fiction">Non-Fiction</option>
+              <option value="educational">Educational</option>
+              <option value="children">Children's Books</option>
+              <option value="technology">Technology & IT</option>
+              <option value="business">Business & Finance</option>
+              <option value="lifestyle">Lifestyle & Wellness</option>
+              <option value="stationery">Stationery & Gifts</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="book-grid" id="book-grid">
+        <!-- fic 1 -->
+        <article
+          class="book-card"
+          data-category="fiction"
+          data-title="Life of Pi"
+        >
+          <div class="book-info">
+            <img src="images/fiction-1.jpg" alt="Life of Pi Book Cover" />
+            <span class="book-category">Fiction</span>
+            <h2>Life of Pi</h2>
+            <p class="book-author">By Yann Martel</p>
+            <p class="book-description">
+              A philosophical survival novel about a 16-year-old Indian boy
+              named Piscine "Pi" Patel who survives 227 days adrift on a
+              lifeboat in the Pacific Ocean with a Bengal tiger named Richard
+              Parker.
             </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 2,450</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- non-fic 1 -->
+        <article
+          class="book-card"
+          data-category="non-fiction"
+          data-title="Atomic Habits"
+        >
+          <div class="book-info">
+            <img
+              src="images/non-fiction-1.jpg"
+              alt="Atomic Habits Book Cover"
+            />
+            <span class="book-category">Non-Fiction</span>
+            <h2>Atomic Habits</h2>
+            <p class="book-author">By James Clear</p>
+            <p class="book-description">
+              An easy and proven way to build good habits and break bad ones.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 1,800</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- children-books 1 -->
+        <article
+          class="book-card"
+          data-category="children"
+          data-title="Charlotte's Web"
+        >
+          <div class="book-info">
+            <img
+              src="images/children-books-1.jpg"
+              alt="Charlotte's Web Book Cover"
+            />
+            <span class="book-category">Children's Books</span>
+            <h2>Charlotte's Web</h2>
+            <p class="book-author">By E.B. White</p>
+            <p class="book-description">
+              A classic children's fantasy novel about a pig named Wilbur and
+              his friendship with a spider named Charlotte, who helps him avoid
+              being slaughtered.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 1,500</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- fic 2 -->
+        <article
+          class="book-card"
+          data-category="fiction"
+          data-title="The Alchemist"
+        >
+          <div class="book-info">
+            <img src="images/fiction-2.jpg" alt="The Alchemist Book Cover" />
+            <span class="book-category">Fiction</span>
+            <h2>The Alchemist</h2>
+            <p class="book-author">By Paulo Coelho</p>
+            <p class="book-description">
+              A philosophical novel about a young shepherd named Santiago who
+              embarks on a journey to find treasure and discovers the true
+              meaning of life.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 2,100</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- educational 1 -->
+        <article
+          class="book-card"
+          data-category="educational"
+          data-title="Learning Mathematics"
+        >
+          <div class="book-info">
+            <img
+              src="images/educational-1.jpg"
+              alt="Learning Mathematics Book Cover"
+            />
+            <span class="book-category">Educational</span>
+            <h2>Learning Mathematics</h2>
+            <p class="book-author">By G. Hardy</p>
+            <p class="book-description">
+              A self-learning reference guide written in simple language to help
+              school and college students transition from basic arithmetic to
+              advanced math.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 5,100</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- fic 3 -->
+        <article
+          class="book-card"
+          data-category="fiction"
+          data-title="The Hobbit"
+        >
+          <div class="book-info">
+            <img src="images/fiction-3.jpg" alt="The Hobbit Book Cover" />
+            <span class="book-category">Fiction</span>
+            <h2>The Hobbit</h2>
+            <p class="book-author">By J.R.R. Tolkein</p>
+            <p class="book-description">
+              A fantasy novel about a young hobbit named Frodo Baggins who
+              embarks on a journey to destroy a powerful ring and save
+              Middle-earth.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 3,240</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- children-books 2 -->
+        <article
+          class="book-card"
+          data-category="children"
+          data-title="Matilda"
+        >
+          <div class="book-info">
+            <img src="images/children-books-2.jpg" alt="Matilda Book Cover" />
+            <span class="book-category">Children's Books</span>
+            <h2>Matilda</h2>
+            <p class="book-author">By Roald Dahl</p>
+            <p class="book-description">
+              A children's novel about a brilliant, book-loving young girl who
+              discovers telekinetic powers while navigating uncaring parents and
+              a cruel school headmistress.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 1,870</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- educational 2 -->
+        <article
+          class="book-card"
+          data-category="educational"
+          data-title="Essential English Grammar"
+        >
+          <div class="book-info">
+            <img
+              src="images/educational-2.jpg"
+              alt="Essential English Grammar Book Cover"
+            />
+            <span class="book-category">Educational</span>
+            <h2>Essential English Grammar</h2>
+            <p class="book-author">By Raymond Murphy</p>
+            <p class="book-description">
+              A a self-study reference and practice book for elementary-level
+              English learners.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 4,250</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- stationery 1 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Scissors"
+        >
+          <div class="book-info">
+            <img src="images/stationery-1.jpg" alt="Scissors Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Scissors</h2>
+            <p class="book-author">School Scissor - 13cm</p>
+            <p class="book-description">
+              A pair of scissors with a 13cm blade, suitable for cutting paper,
+              fabric, and other materials.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 120</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- non-fic 2 -->
+        <article
+          class="book-card"
+          data-category="non-fiction"
+          data-title="Lean In"
+        >
+          <div class="book-info">
+            <img src="images/non-fiction-2.jpg" alt="Lean In Book Cover" />
+            <span class="book-category">Non-Fiction</span>
+            <h2>Lean In</h2>
+            <p class="book-author">By Sheryl Sandberg</p>
+            <p class="book-description">
+              Encourages women to pursue leadership roles and overcome workplace
+              and personal barriers.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 2,420</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- non-fic 3 -->
+        <article
+          class="book-card"
+          data-category="non-fiction"
+          data-title="The Laws of Human Nature"
+        >
+          <div class="book-info">
+            <img
+              src="images/non-fiction-3.jpg"
+              alt="The Laws of Human Nature Book Cover"
+            />
+            <span class="book-category">Non-Fiction</span>
+            <h2>The Laws of Human Nature</h2>
+            <p class="book-author">By Robert Greene</p>
+            <p class="book-description">
+              A non-fiction psychology and strategy book that breaks down human
+              behavior and hidden motivations into 18 laws.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 4,200</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- stationery 2 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Calculator"
+        >
+          <div class="book-info">
+            <img src="images/stationery-2.jpg" alt="Calculator Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Calculator</h2>
+            <p class="book-author">School Calculator</p>
+            <p class="book-description">
+              A school calculator suitable for mathematical calculations.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 920</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- children-books 3 -->
+        <article
+          class="book-card"
+          data-category="children"
+          data-title="The Gruffalo"
+        >
+          <div class="book-info">
+            <img
+              src="images/children-books-3.jpg"
+              alt="The Gruffalo Book Cover"
+            />
+            <span class="book-category">Children's Books</span>
+            <h2>The Gruffalo</h2>
+            <p class="book-author">By Julia Donaldson</p>
+            <p class="book-description">
+              A children's fiction picture book about a clever little mouse who
+              outwits hungry woodland predators—and eventually a real
+              Gruffalo—using his imagination.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 1,320</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- stationery 3 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Stapler"
+        >
+          <div class="book-info">
+            <img src="images/stationery-3.jpg" alt="Stapler Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Stapler</h2>
+            <p class="book-author">
+              Office Stapler, Stapler for Desk Portable Durable Staplers Office
+              Supplies
+            </p>
+            <p class="book-description">
+              A stapler suitable for office and school use, designed for
+              durability and ease of use.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 350</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- stationery 4 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Pencil Cases"
+        >
+          <div class="book-info">
+            <img src="images/stationery-4.jpg" alt="Pencil Cases Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Pencil Cases</h2>
+            <p class="book-author">
+              Large Capacity Pencil Bag Pouch Holder Box, Office, Student
+              Stationery Organizer School Supplies
+            </p>
+            <p class="book-description">
+              A pencil case suitable for students and office use, designed to
+              hold pens, pencils, and other stationery items.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 2,200</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- non-fic 4 -->
+        <article
+          class="book-card"
+          data-category="non-fiction"
+          data-title="Welcome Home"
+        >
+          <div class="book-info">
+            <img src="images/non-fiction-4.jpg" alt="Welcome Home Book Cover" />
+            <span class="book-category">Non-Fiction</span>
+            <h2>Welcome Home</h2>
+            <p class="book-author">By Najwa Zebian</p>
+            <p class="book-description">
+              A powerful and inspiring book that explores the themes of
+              self-discovery, healing, and finding a sense of belonging in the
+              world.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 3,280</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- educational 3 -->
+        <article
+          class="book-card"
+          data-category="educational"
+          data-title="Beyond Popular Science"
+        >
+          <div class="book-info">
+            <img
+              src="images/educational-3.jpg"
+              alt="Beyond Popular Science Book Cover"
+            />
+            <span class="book-category">Educational</span>
+            <h2>Beyond Popular Science</h2>
+            <p class="book-author">By David H. Silver</p>
+            <p class="book-description">
+              Bridges accessible scientific storytelling with rigorous math,
+              physics, and conceptual frameworks with some undergraduate
+              background in math and physics.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 5,700</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- stationery 5 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Sticky Notes"
+        >
+          <div class="book-info">
+            <img src="images/stationery-5.jpg" alt="Sticky Notes Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Sticky Notes</h2>
+            <p class="book-author">
+              100/300/500 Sheets, Multicolor, 3" x 3" Size
+            </p>
+            <p class="book-description">
+              A pack of sticky notes in various colors and sizes, suitable for
+              note-taking, reminders, and organization.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 200</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- gift 1 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Gift Voucher"
+        >
+          <div class="book-info">
+            <img src="images/gift-1.jpg" alt="Gift Voucher Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Gift Voucher</h2>
+            <p class="book-author">
+              Rs. 1,000 / Rs. 2,000 / Rs. 3,000 / Rs. 5,000
+            </p>
+            <p class="book-description">
+              A gift voucher that can be used to purchase any item from our
+              store, making it a perfect gift for any occasion.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 1,000</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- gift 2 -->
+        <article
+          class="book-card"
+          data-category="stationery"
+          data-title="Gift Bag"
+        >
+          <div class="book-info">
+            <img src="images/gift-2.jpg" alt="Gift Bag Cover" />
+            <span class="book-category">Stationery</span>
+            <h2>Gift Bag</h2>
+            <p class="book-author">
+              Rs. 500 / Rs. 1,500 / Rs. 3,000 / Rs. 5,000
+            </p>
+            <p class="book-description">
+              A gift bag that can be used to purchase any item from our store,
+              making it a perfect gift for any occasion.
+            </p>
+            <div class="book-card-bottom">
+              <strong>Rs. 500</strong>
+              <div>
+                <button class="button button-small add-cart" type="button">
+                  Add Cart</button
+                ><button
+                  class="button button-small button-navy order-now"
+                  type="button"
+                >
+                  Order Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+      <p class="empty-state" id="empty-state" hidden>
+        No books match your search. Try another title or category.
+      </p>
+    </main>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="index.html">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+            <span>Book<span>World</span></span>
+          </a>
+
+          <p>
+            A welcoming place to discover your next favorite book. Explore
+            stories, find inspiration and enjoy the world of reading.
+          </p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="Pinterest">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
         </div>
 
-        <div class="footer-details">
-            <h3>Stay Updated with Book World</h3>
-            <input type="email" placeholder="Enter your email"><br>
-            <button>Subscribe</button>
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
         </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+          <h3>Contact Information</h3>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Book Street, City Center, Sri Lanka
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +94 12 345 6789
+          </p>
+
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:bookworld@gmail.com"> bookworld@gmail.com </a>
+          </p>
         </div>
+
+        <!-- NEWSLETTER -->
+        <div class="subscribe-form">
+          <h3>Stay Updated</h3>
+
+          <p>
+            Get updates about new arrivals, popular reads and featured
+            collections.
+          </p>
+
+          <form class="subscribe-row">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            />
+
+            <button class="button button-orange" type="submit">
+              Subscribe
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <small class="form-message" aria-live="polite"></small>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2026 BookWorld. All rights reserved.</p>
+
+        <p>Student project created for educational purposes.</p>
+      </div>
     </footer>
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
