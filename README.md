@@ -1,52 +1,100 @@
-# Book World – Book Shop Website
+# 📚 BookWorld – Bookshop Management System
 
-This is a frontend Book Shop website developed as a student project using **HTML** and **CSS**.
+**BookWorld** is a responsive frontend bookshop website designed to provide users with a simple and enjoyable browsing experience. It allows visitors to explore different book collections, discover popular titles, view customer testimonials, and find contact information through a clean and user-friendly interface.
 
----
+This project was developed as part of my learning journey in web development and UI/UX design.
 
-## 🌟 Features
-- Home page (index.html)
-- Explore Books page (Best Selling Books of the Month, New Arrivals, etc.)
-- Categories page 
-- Fiction page
-- Non-Fiction page
-- Educational Books page
-- Children’s Books page
-- Stationery page
-- Gifts & Cards page
-- Customer Testimonials page
-- Contact Us page with form
-- Fixed Header and Footer for Better Navigation
-- Responsive Design (Mobile & Desktop Friendly)
-- Clean UI Design
+## 🌐 Live Demo
 
----
+🔗 [Visit BookWorld Website](https://thakshila17.github.io/book-world-website/)
 
-## 🛠 Technologies Used
-- HTML
-- CSS
+## ✨ Key Features
 
----
+- **Home Page** – Welcoming landing page with featured collections and navigation.
+- **Book Categories** – Organized book collections for easy browsing.
+- **Explore Books** – Browse books across different collections.
+- **New Arrivals** – Discover recently added books.
+- **Best-Selling Books** – Explore popular book selections.
+- **Fiction & Non-Fiction** – Dedicated sections for different reading interests.
+- **Educational & Children's Books** – Collections for learning and young readers.
+- **Stationery, Gifts & Cards** – Additional product categories.
+- **Customer Testimonials** – Section displaying customer feedback.
+- **Contact Us** – Contact information and an inquiry form.
+- **Responsive Design** – Layouts adapted for desktop and mobile screens.
+- **Consistent Navigation** – Shared header and footer across the website.
 
-## 📌 Project Status
-This project is currently implemented as a **static frontend website**.  
-Backend features such as login, admin panel, and database integration are planned for future versions.
+## 🛠️ Technologies Used
 
-**Student Project – Educational Purpose Only**
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and content |
+| CSS3 | Styling, layouts, and responsive design |
+| JavaScript | Interactive frontend functionality |
 
----
+## 📱 Responsive Design
+
+BookWorld is designed to provide a consistent browsing experience across different screen sizes, including desktop and mobile devices.
 
 ## 📸 Screenshots
-<img src="screenshots/home-page.png" alt="Home Page" width="400"> <img src="screenshots/categories-page.png" alt="Categories Page" width="400">
-<img src="screenshots/fiction-page.png" alt="Fiction Page" width="400"> <img src="screenshots/contact-us-page.png" alt="Contact Us Page" width="400">
+
+## Desktop Views
+---
+### Categories Page
+![Categories Page](screenshots/categories-page.png)
+
+### Explore Books
+![Explore Books](screenshots/explore-books-page.png)
+
+### Testimonials Page
+![Fiction Page](screenshots/testimonials-page.png)
+
+### Contact Us Page
+![Contact Us Page](screenshots/contact-us-page.png)
+
 ---
 
-## 👤 Author
-- **Name:** Thakshila Maduwanthi
-## 🔗 Links
-- Live Demo: [Book World Website](https://thakshila17.github.io/book-world-website/)
-- Source Code: [GitHub Repository](https://github.com/Thakshila17/book-world-website)
-  
+## Mobile Views
+---
+### Home Page
+![Home Page](screenshots/Home-Mobile.png)
+
+### Explore Books Page
+![Explore Books Page](screenshots/Explore-Mobile.png)
+
+### Categories Page
+![Categories Page](screenshots/Category-Mobile.png)
+
+## 🚀 Getting Started
+
+To run this project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Thakshila17/book-world-website.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Open `index.html` in your browser or use the Live Server extension.
+
+## 📌 Project Status
+
+**Current Version:** Frontend Implementation
+
+BookWorld is currently a static frontend project. Login and registration, backend functionality, user authentication, database integration, and administrative features are not yet implemented.
+
+## 👩‍💻 Author
+
+**Thakshila Maduwanthi**
+
+- GitHub: [Thakshila17](https://github.com/Thakshila17)
+- LinkedIn: [Thakshila Maduwanthi](https://linkedin.com/in/thakshila17)
+
+## 📄 Disclaimer
+
+This website was developed as a student project for educational and portfolio purposes.
+
 ---
 
-⭐ Feel free to explore and provide feedback!
+⭐ If you find this project interesting, feel free to explore the live demo and source code!
