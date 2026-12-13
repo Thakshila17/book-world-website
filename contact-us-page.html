@@ -1,93 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Book World</title>
-
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/contact-us-page.css">
-</head>
-
-<body>
-
-    <!-- HEADER -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookWorld | Contact Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/mobile-responsive.css" />
+  </head>
+  <body>
+    <!-- LOGO -->
     <header class="site-header">
-        <div class="header-container">
+      <div class="header-container">
+        <!-- MOBILE MENU TOGGLE -->
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <a class="brand" href="index.html">
+          <div class="brand-mark">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+          </div>
+          <span>Book<span>World</span></span>
+        </a>
 
-        <div class="brand">
-            <img src="images/logo.jpg" alt="Book World Logo" class="site-logo">
+        <!-- NAV BAR -->
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a class="active" href="contact-us-page.html">Contact Us</a>
+        </nav>
 
-            <div class="title-area">
-                <h1 class="site-title">Book World</h1>
-            </div>
-        </div>
-        </div>
+        <a class="profile-link" aria-label="Your account">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
     </header>
-
-    <!-- MAIN CONTENT -->
-    <main>
-        <h2 class="page-title">Contact Us</h2>
-
-        <!-- CONTACT INFO & MAP -->
-        <div class="contact-info">
-            <p><strong>BOOK WORLD</strong></p>
-            <p>Address: 123 Book Street, City Center, Sri Lanka</p>
-            <p>Contact: +94 12 345 6789</p>
-            <p>E-mail: bookworld@gmail.com</p>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.58638673353!2d79.77380163754259!3d6.922001983977421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo!5e0!3m2!1sen!2slk!4v1765882643127!5m2!1sen!2slk" allowfullscreen="" loading="lazy"></iframe>
+    <main class="page-main">
+      <div class="page-intro">
+        <a class="back-link" href="index.html">← Back to home</a>
+        <div class="intro-center">
+          <h1>Contact BookWorld</h1>
+          <p>Have a question or suggestion? Send us a message...</p>
         </div>
-
-        <!-- CUSTOMER FORM -->
-        <div class="customer-form">
-        <form>
-            <h2>Contact Us</h2>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required>
-
-            <label for="email">E-mail Address</label>
-            <input type="email" id="email" name="email" required>
-
-            <label for="contact">Contact No.</label>
-            <input type="text" id="contact" name="contact">
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-
-            <div class="radio-group">
-                <label><input type="radio" name="customer_type" value="new"> New Customer</label>
-                <label><input type="radio" name="customer_type" value="returning"> Regular Customer</label>
+      </div>
+      <section class="contact-layout">
+        <div class="contact-details">
+          <span class="eyebrow">Visit or contact us</span>
+          <div class="contact-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Address</strong>
+              <p>123 Book Street, City Center, Sri Lanka</p>
             </div>
-
-            <input type="submit" value="Submit">
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Phone</strong>
+              <p>+94 12 345 6789</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>bookworld@gmail.com</p>
+            </div>
+          </div>
+          <div class="map-placeholder">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15834.591484817922!2d79.99759085000001!3d7.166642649999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2slk!4v1796570311816!5m2!1sen!2slk"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+        <!-- Feedback Form -->
+        <form class="feedback-form" id="feedback-form">
+          <h2>Send Message</h2>
+          <label for="name">Name</label
+          ><input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Enter your name"
+            required
+          />
+          <label for="email">Email</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="Enter your email"
+            required
+          />
+          <label for="feedback">Feedback</label
+          ><textarea
+            id="feedback"
+            name="feedback"
+            rows="5"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+          <fieldset>
+            <legend>Customer type</legend>
+            <label class="radio-label"
+              ><input type="radio" name="customer" value="new" required /> New
+              customer</label
+            ><label class="radio-label"
+              ><input type="radio" name="customer" value="regular" /> Regular
+              customer</label
+            >
+          </fieldset>
+          <button class="button button-navy submit-button" type="submit">
+            Submit
+          </button>
+          <small
+            class="form-message"
+            id="feedback-message"
+            aria-live="polite"
+          ></small>
         </form>
-        </div>
-
-        <!-- BACK LINK -->
-        <div class="back-link">
-            <a href="index.html">← Back</a>
-        </div>
+      </section>
     </main>
-
     <!-- FOOTER -->
-    <footer>
-        <div class="footer-container">
-        <div class="footer-info">
-            <h3>Book World</h3>
-            <p>
-                123 Book Street <br>
-                City Center <br>
-                Sri Lanka <br>
-                Phone: +94 12 345 6789 <br>
-                Email: bookworld@gmail.com
-            </p>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="index.html">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+            <span>Book<span>World</span></span>
+          </a>
+
+          <p>
+            A welcoming place to discover your next favorite book. Explore
+            stories, find inspiration and enjoy the world of reading.
+          </p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="Pinterest">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
         </div>
-        <div class="footer-details">
-            <h3>Stay Updated with Book World</h3>
-            <input type="email" placeholder="Enter your email"><br>
-            <button>Subscribe</button>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
         </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+          <h3>Contact Information</h3>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Book Street, City Center, Sri Lanka
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +94 12 345 6789
+          </p>
+
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:bookworld@gmail.com"> bookworld@gmail.com </a>
+          </p>
         </div>
+
+        <!-- NEWSLETTER -->
+        <div class="subscribe-form">
+          <h3>Stay Updated</h3>
+
+          <p>
+            Get updates about new arrivals, popular reads and featured
+            collections.
+          </p>
+
+          <form class="subscribe-row">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            />
+
+            <button class="button button-orange" type="submit">
+              Subscribe
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <small class="form-message" aria-live="polite"></small>
+        </div>
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2026 BookWorld. All rights reserved.</p>
+
+        <p>Student project created for educational purposes.</p>
+      </div>
     </footer>
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
