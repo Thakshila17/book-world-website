@@ -39,12 +39,12 @@ BookWorld is designed to provide a consistent browsing experience across differe
 
 ### 🖥️ Desktop Views
 
-<img src="screenshots/category-page.png" width="50%" alt="Categories Page"> <img src="screenshots/explore-books-page.png" width="50%" alt="Explore Books"> 
-<img src="screenshots/testimonials-page.png" width="50%" alt="Testimonials Page"> <img src="screenshots/contact-us-page.png" width="50%" alt="Contact Us Page">
+<img src="screenshots/category-page.png" width="40%" alt="Categories Page"> <img src="screenshots/explore-books-page.png" width="40%" alt="Explore Books"> 
+<img src="screenshots/testimonials-page.png" width="40%" alt="Testimonials Page"> <img src="screenshots/contact-us-page.png" width="40%" alt="Contact Us Page">
 
 ### 📱 Mobile Views
 
-<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page"> <img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books"> <img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">
+<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page">    <img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books">      <img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">
 
 ## 🚀 Getting Started
 
