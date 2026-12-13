@@ -70,9 +70,6 @@ BookWorld is currently a static frontend project. Login and registration, backen
 
 **Thakshila Maduwanthi**
 
-- GitHub: [Thakshila17](https://github.com/Thakshila17)
-- LinkedIn: [Thakshila Maduwanthi](https://linkedin.com/in/thakshila17)
-
 ## Disclaimer
 
 This website was developed as a student project for educational purposes.
