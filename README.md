@@ -37,32 +37,19 @@ BookWorld is designed to provide a consistent browsing experience across differe
 
 ## 📸 Screenshots
 
-## Desktop Views
----
-### Categories Page
-![Categories Page](screenshots/categories-page.png)
+### 🖥️ Desktop Views
 
-### Explore Books
-![Explore Books](screenshots/explore-books-page.png)
+\<table>   \<tr>     \<td>\<img src="screenshots/categories-page.png" width="100%" alt="Categories Page">\</td>     \<td>\<img src="screenshots/explore-books-page.png" width="100%" alt="Explore Books">\</td>   \</tr>   \<tr>     \<td>\<img src="screenshots/testimonials-page.png" width="100%" alt="Testimonials Page">\</td>     \<td>\<img src="screenshots/contact-us-page.png" width="100%" alt="Contact Us Page">\</td>   \</tr> \</table>
 
-### Testimonials Page
-![Fiction Page](screenshots/testimonials-page.png)
+### 📱 Mobile Views
 
-### Contact Us Page
-![Contact Us Page](screenshots/contact-us-page.png)
-
----
-
-## Mobile Views
----
-### Home Page
-![Home Page](screenshots/Home-Mobile.png)
-
-### Explore Books Page
-![Explore Books Page](screenshots/Explore-Mobile.png)
-
-### Categories Page
-![Categories Page](screenshots/Category-Mobile.png)
+\<table>
+&#x20; \<tr>
+&#x20;   \<td>\<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page">\</td>
+&#x20;   \<td>\<img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books">\</td>
+&#x20;   \<td>\<img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">\</td>
+&#x20; \</tr>
+\</table>
 
 ## 🚀 Getting Started
 
