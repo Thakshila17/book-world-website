@@ -1,14 +1,14 @@
-# 📚 BookWorld – Bookshop Management System
+# BookWorld - Bookshop Management System
 
 **BookWorld** is a responsive frontend bookshop website designed to provide users with a simple and enjoyable browsing experience. It allows visitors to explore different book collections, discover popular titles, view customer testimonials, and find contact information through a clean and user-friendly interface.
 
 This project was developed as part of my learning journey in web development and UI/UX design.
 
-## 🌐 Live Demo
+## Live Demo
 
 🔗 [Visit BookWorld Website](https://thakshila17.github.io/book-world-website/)
 
-## ✨ Key Features
+## Key Features
 
 - **Home Page** – Welcoming landing page with featured collections and navigation.
 - **Book Categories** – Organized book collections for easy browsing.
@@ -23,7 +23,7 @@ This project was developed as part of my learning journey in web development and
 - **Responsive Design** – Layouts adapted for desktop and mobile screens.
 - **Consistent Navigation** – Shared header and footer across the website.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -31,7 +31,7 @@ This project was developed as part of my learning journey in web development and
 | CSS3 | Styling, layouts, and responsive design |
 | JavaScript | Interactive frontend functionality |
 
-## 📱 Responsive Design
+## Responsive Design
 
 BookWorld is designed to provide a consistent browsing experience across different screen sizes, including desktop and mobile devices.
 
@@ -39,16 +39,14 @@ BookWorld is designed to provide a consistent browsing experience across differe
 
 ### 🖥️ Desktop Views
 
-### Book Categories Page <img src="screenshots/category-page.png" width="48%" alt="Categories Page"> ### Explore Books Page <img src="screenshots/explore-books-page.png" width="48%" alt="Explore Books"> 
+<img src="screenshots/category-page.png" width="48%" alt="Categories Page"> <img src="screenshots/explore-books-page.png" width="48%" alt="Explore Books"> 
 <img src="screenshots/testimonials-page.png" width="48%" alt="Testimonials Page"> <img src="screenshots/contact-us-page.png" width="48%" alt="Contact Us Page">
 
 ### 📱 Mobile Views
 
-<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page">    
-<img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books">      
-<img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">
+<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page"> <img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books"> <img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">
 
-## 🚀 Getting Started
+## Getting Started
 
 To run this project locally:
 
@@ -75,9 +73,9 @@ BookWorld is currently a static frontend project. Login and registration, backen
 - GitHub: [Thakshila17](https://github.com/Thakshila17)
 - LinkedIn: [Thakshila Maduwanthi](https://linkedin.com/in/thakshila17)
 
-## 📄 Disclaimer
+## Disclaimer
 
-This website was developed as a student project for educational and portfolio purposes.
+This website was developed as a student project for educational purposes.
 
 ---
 
