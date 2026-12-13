@@ -39,7 +39,7 @@ BookWorld is designed to provide a consistent browsing experience across differe
 
 ### 🖥️ Desktop Views
 
-<img src="screenshots/category-page.png" width="48%" alt="Categories Page"> <img src="screenshots/explore-books-page.png" width="48%" alt="Explore Books"> 
+### Book Categories Page <img src="screenshots/category-page.png" width="48%" alt="Categories Page"> ### Explore Books Page <img src="screenshots/explore-books-page.png" width="48%" alt="Explore Books"> 
 <img src="screenshots/testimonials-page.png" width="48%" alt="Testimonials Page"> <img src="screenshots/contact-us-page.png" width="48%" alt="Contact Us Page">
 
 ### 📱 Mobile Views
