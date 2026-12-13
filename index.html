@@ -1,62 +1,332 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page | Book World</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookWorld | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/mobile-responsive.css" />
+  </head>
+   <!-- LOGO --> 
+    <header class="site-header">
+      <div class="header-container">
+        <!-- MOBILE MENU TOGGLE -->
+<button
+  class="menu-toggle"
+  type="button"
+  aria-label="Open navigation menu"
+  aria-expanded="false"
+  aria-controls="main-navigation"
+>
+  <i class="fa-solid fa-bars"></i>
+</button>
+        <a class="brand" href="index.html">
+          <div class="brand-mark">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+          </div>
+          <span>Book<span>World</span></span>
+        </a>
 
-    <link rel="stylesheet" href="styles/index.css">
-</head>
+        <!-- NAV BAR -->
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="active" href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
+        </nav>
 
-<body>
+        <a
+          class="profile-link"
+          aria-label="Your account"
+        >
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+    </header>
+  <body>
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="hero-overlay">
+          <div class="hero-content">
+            <h1>
+              Your favorite place to
+              <br />
+              <em>explore the world of books.</em>
+            </h1>
 
-<!-- HEADER -->
-<header class="site-header">
-    <div class="header-container">
-    <nav>
-        <ul class="header-nav">
-            <li><a href="categories-page.html">Categories</a></li>
-            <li><a href="testimonial-page.html">Testimonials</a></li>
-            <li><a href="contact-us-page.html">Contact Us</a></li>
-        </ul>
-    </nav>
+            <p>
+              Discover best-selling books, new arrivals, and timeless stories
+              selected for every kind of reader.
+            </p>
+
+            <div class="hero-buttons">
+              <a class="button-explore" href="explore-books-page.html">
+                Explore Books
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!-- HOME - CATEGORY SECTION -->
+<section class="section categories-section">
+  <div class="section-heading">
+    <div>
+      <h2>Explore by category</h2>
     </div>
-</header>
 
-<!-- MAIN CONTENT -->
-<section class="hero">
-    <h1>Book World</h1>
-    <img src="images/logo.jpg" alt="Book World Logo">
-    <p>Your favorite place to explore the world of books.</p>
-    <p>Discover best-selling books, new arrivals, and timeless stories.</p>
-    <a href="explore-books-page.html" aria-label="Explore available books">Explore Books</a>
+    <a class="text-link" href="categories-page.html">
+      View other categories
+      <i class="fa-solid fa-arrow-right"></i>
+    </a>
+  </div>
+
+  <!-- CATEGORY CARDS -->
+  <div class="category-grid">
+
+    <!-- NEW ARRIVALS -->
+    <div class="category-card">
+      <img src="images/category-c9.jpg" alt="New Arrivals Books" />
+
+      <div class="category-overlay">
+        <h3>New Arrivals</h3>
+        <span class="card-arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </div>
+    </div>
+
+    <!-- BEST SELLING -->
+    <div class="category-card">
+      <img src="images/category-c10.jpg" alt="Best Selling Books" />
+
+      <div class="category-overlay">
+        <h3>Best Selling Books</h3>
+        <span class="card-arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </div>
+    </div>
+
+    <!-- AWARD WINNING -->
+    <div class="category-card">
+      <img src="images/category-c11.jpg" alt="Award Winning Books" />
+
+      <div class="category-overlay">
+        <h3>Award Winning Books</h3>
+        <span class="card-arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- MOVING FEATURE STRIP -->
+<section class="feature-strip">
+
+  <div class="feature-track">
+
+    <!-- FIRST SET -->
+    <div class="feature-item">
+      <i class="fa-solid fa-book-open"></i>
+      <div>
+        <strong>Curated Collections</strong>
+        <span>Books selected for every reader</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <div>
+        <strong>Easy Discovery</strong>
+        <span>Find books by category</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-users"></i>
+      <div>
+        <strong>Reader Community</strong>
+        <span>Share your reading experience</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-bookmark"></i>
+      <div>
+        <strong>Save Your Favorites</strong>
+        <span>Keep track of books you love</span>
+      </div>
+    </div>
+
+    <!-- DUPLICATE SET FOR CONTINUOUS MOVEMENT -->
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-book-open"></i>
+      <div>
+        <strong>Curated Collections</strong>
+        <span>Books selected for every reader</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <div>
+        <strong>Easy Discovery</strong>
+        <span>Find books by category</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-users"></i>
+      <div>
+        <strong>Reader Community</strong>
+        <span>Share your reading experience</span>
+      </div>
+    </div>
+
+    <span class="feature-divider"></span>
+
+    <div class="feature-item">
+      <i class="fa-solid fa-bookmark"></i>
+      <div>
+        <strong>Save Your Favorites</strong>
+        <span>Keep track of books you love</span>
+      </div>
+    </div>
+
+  </div>
 </section>
 
 <!-- FOOTER -->
-<footer>
-    <div class="footer-container">
-        <div class="footer-info">
-            <h3>Book World</h3>
-            <p>
-                123 Book Street <br>
-                City Center <br>
-                Sri Lanka <br>
-                Phone: +94 12 345 6789 <br>
-                Email: bookworld@gmail.com
-            </p>
-        </div>
+ <footer class="site-footer">
+  <div class="footer-container">
+  
+    <div class="footer-brand">
+      <a class="brand brand-light" href="index.html">
+        <img src="images/logo.jpg" alt="BookWorld Logo">
+        <span>Book<span>World</span></span>
+      </a>
 
-        <div class="footer-details">
-            <h3>Stay Updated With Book World</h3>
-            <input type="email" placeholder="Enter your email"><br>
-            <button>Subscribe</button>
-        </div>
+      <p>
+        A welcoming place to discover your next favorite book.
+        Explore stories, find inspiration and enjoy the world of reading.
+      </p>
+
+      <div class="footer-socials">
+         <a href="#" aria-label="Pinterest">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
     </div>
 
-    <p class="disclaimer">
-        This website is a student project created for educational purposes only.
-    </p>
-</footer>
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
 
-</body>
+      <a href="index.html">Home</a>
+      <a href="categories-page.html">Categories</a>
+      <a href="explore-books-page.html">Explore Books</a>
+      <a href="testimonial-page.html">Testimonials</a>
+      <a href="contact-us-page.html">Contact Us</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-contact">
+      <h3>Contact Information</h3>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Book Street, City Center, Sri Lanka
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +94 12 345 6789
+      </p>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:bookworld@gmail.com">
+          bookworld@gmail.com
+        </a>
+      </p>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="subscribe-form">
+      <h3>Stay Updated</h3>
+
+      <p>
+        Get updates about new arrivals, popular reads and featured collections.
+      </p>
+
+      <form class="subscribe-row">
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          aria-label="Email address"
+          required
+        />
+
+        <button class="button button-orange" type="submit">
+          Subscribe
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+
+      <small class="form-message" aria-live="polite"></small>
+    </div>
+
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 BookWorld. All rights reserved.
+    </p>
+
+    <p>
+      Student project created for educational purposes.
+    </p>
+  </div>
+
+</footer>
+    <script src="js/script.js"></script>
+  </body>
 </html>

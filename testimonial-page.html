@@ -1,109 +1,210 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testimonials | Book World</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookWorld | Testimonials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/mobile-responsive.css" />
+  </head>
+  <body>
+    <!-- LOGO -->
+    <header class="site-header">
+      <div class="header-container">
+        <!-- MOBILE MENU TOGGLE -->
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <a class="brand" href="index.html">
+          <div class="brand-mark">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+          </div>
+          <span>Book<span>World</span></span>
+        </a>
 
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/testimonial-page.css">
-</head>
+        <!-- NAV BAR -->
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a class="active" href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
+        </nav>
 
-<body>
-
-<!-- HEADER -->
-<header class="site-header">
-    <div class="header-container">
-
-        <div class="brand">
-            <img src="images/logo.jpg" alt="Book World Logo" class="site-logo">
-
-            <div class="title-area">
-                <h1 class="site-title">Book World</h1>
-            </div>
-
+        <a class="profile-link" aria-label="Your account">
+          <i class="fa-solid fa-user"></i>
+        </a>
+      </div>
+    </header>
+    <main class="page-main">
+      <div class="page-intro">
+        <a class="back-link" href="index.html">← Back to home</a>
+        <div class="intro-center">
+          <h1>Customer testimonials</h1>
+          <p>See what our reading community has to say about BookWorld.....</p>
         </div>
-    </div>
-</header>
+      </div>
+      <section class="testimonial-grid">
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p class="quote-text">
+            I found the book I had been searching for. The categories made
+            browsing simple and enjoyable.
+          </p>
+          <div class="reader">
+            <span class="reader-avatar">A</span>
+            <div><strong>Amaya</strong><small>BookWorld reader</small></div>
+          </div>
+          <div class="rating">★★★★★</div>
+        </article>
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p class="quote-text">
+            A lovely collection with something for every mood. I enjoyed
+            exploring the educational section.
+          </p>
+          <div class="reader">
+            <span class="reader-avatar">D</span>
+            <div><strong>Dineth</strong><small>BookWorld reader</small></div>
+          </div>
+          <div class="rating">★★★★★</div>
+        </article>
+        <article class="testimonial-card">
+          <div class="quote-mark">“</div>
+          <p class="quote-text">
+            The website is easy to use and helped me discover a new story to
+            read during my free time.
+          </p>
+          <div class="reader">
+            <span class="reader-avatar">S</span>
+            <div><strong>Shenali</strong><small>BookWorld reader</small></div>
+          </div>
+          <div class="rating">★★★★★</div>
+        </article>
+      </section>
+      <section class="feedback-banner">
+        <div>
+          <span class="eyebrow">Your experience matters</span>
+          <h2>Have you visited BookWorld?</h2>
+          <p>
+            We would love to hear what you think about your reading experience.
+          </p>
+        </div>
+        <a class="button button-orange" href="contact-us-page.html"
+          >Share feedback →</a
+        >
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a class="brand brand-light" href="index.html">
+            <img src="images/logo.jpg" alt="BookWorld Logo" />
+            <span>Book<span>World</span></span>
+          </a>
 
-<!-- MAIN CONTENT -->
-<main>
-    <h2 class="page-title">Customer Testimonials</h2>
+          <p>
+            A welcoming place to discover your next favorite book. Explore
+            stories, find inspiration and enjoy the world of reading.
+          </p>
 
-    <div class="testimonial-container">
+          <div class="footer-socials">
+            <a href="#" aria-label="Pinterest">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
 
-        <!-- TESTIMONIAL 1 -->
-        <div class="testimonial-card">
-            <h3>Kasun Perera</h3>
-            <p><strong>Date:</strong> August 27, 2024</p>
-            <p>"Highly recommended to everyone. This bookstore has many amazing and wonderful books."</p>
-            <video controls>
-                <source src="Kasun-testimonial.mp4" type="video/mp4">
-            </video>
-            <audio controls>
-                <source src="Kasun-audio.mp3" type="audio/mp3">
-            </audio>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
         </div>
 
-        <!-- TESTIMONIAL 2 -->
-        <div class="testimonial-card">
-            <h3>Amali Silva</h3>
-            <p><strong>Date:</strong> November 10, 2024</p>
-            <p>"An amazing service. I am very satisfied with their books and thanks for the gifts."</p>
-            <video controls>
-                <source src="Amali-testimonial.mp4" type="video/mp4">
-            </video>
-            <audio controls>
-                <source src="Amali-audio.mp3" type="audio/mp3">
-            </audio>
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="categories-page.html">Categories</a>
+          <a href="explore-books-page.html">Explore Books</a>
+          <a href="testimonial-page.html">Testimonials</a>
+          <a href="contact-us-page.html">Contact Us</a>
         </div>
 
-        <!-- TESTIMONIAL 3 -->
-        <div class="testimonial-card">
-            <h3>John David</h3>
-            <p><strong>Date:</strong> April 3, 2025</p>
-            <p>"This bookstore never disappoints! I always find exactly what I'm looking for."</p>
-            <video controls>
-                <source src="John-testimonial.mp4" type="video/mp4">
-            </video>
-            <audio controls>
-                <source src="John-audio.mp3" type="audio/mp3">
-            </audio>
+        <!-- CONTACT -->
+        <div class="footer-contact">
+          <h3>Contact Information</h3>
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Book Street, City Center, Sri Lanka
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone"></i>
+            +94 12 345 6789
+          </p>
+
+          <p>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:bookworld@gmail.com"> bookworld@gmail.com </a>
+          </p>
         </div>
 
-    </div>
+        <!-- NEWSLETTER -->
+        <div class="subscribe-form">
+          <h3>Stay Updated</h3>
 
-    <div class="feedback">
-        <label><input type="checkbox"> Did you enjoy our service?</label>
-    </div>
+          <p>
+            Get updates about new arrivals, popular reads and featured
+            collections.
+          </p>
 
-    <!-- BACK LINK -->
-    <div class="back-link">
-        <a href="index.html">← Back</a>
-    </div>
-</main>
+          <form class="subscribe-row">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            />
 
-<!-- FOOTER -->
-<footer>
-    <div class="footer-container">
+            <button class="button button-orange" type="submit">
+              Subscribe
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
 
-        <div class="footer-info">
-            <h3>Book World</h3>
-            <p>
-                123 Book Street <br>
-                City Center <br>
-                Sri Lanka <br>
-                Phone: +94 12 345 6789 <br>
-                Email: bookworld@gmail.com
-            </p>
+          <small class="form-message" aria-live="polite"></small>
         </div>
+      </div>
 
-        <div class="footer-details">
-            <h3>Stay Updated with Book World</h3>
-            <input type="email" placeholder="Enter your email"><br>
-            <button>Subscribe</button>
-        </div>
-    </div>
-</footer>
-</body>
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2026 BookWorld. All rights reserved.</p>
+
+        <p>Student project created for educational purposes.</p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
 </html>
