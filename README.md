@@ -44,7 +44,7 @@ BookWorld is designed to provide a consistent browsing experience across differe
 
 ### 📱 Mobile Views
 
-<img src="screenshots/Home-Mobile.png" width="150" alt="Mobile Home Page"> <img src="screenshots/Explore-Mobile.png" width="150" alt="Mobile Explore Books"> <img src="screenshots/Category-Mobile.png" width="150" alt="Mobile Categories">
+<img src="screenshots/home-mobile.jpeg" width="150" alt="Mobile Home Page"> <img src="screenshots/explore-mobile.jpeg" width="150" alt="Mobile Explore Books"> <img src="screenshots/category-mobile.jpeg" width="150" alt="Mobile Categories"> <img src="screenshots/cart-mobile.jpeg" width="150" alt="Mobile Cart Display"> <img src="screenshots/footer-mobile.jpeg" width="150" alt="Mobile Footer">
 
 ## Getting Started
 
